@@ -1,0 +1,19 @@
+# Anonimation - Requirements
+# Core
+Flask==3.1.3
+Pillow==10.2.0
+gunicorn==23.0.0
+
+# PDF Processing
+PyMuPDF==1.25.5
+
+# Vision Engine (NEW)
+opencv-python-headless>=4.8.0
+easyocr>=1.7.0
+
+# LLM (mantener para clasificación)
+google-generativeai==0.8.4
+requests>=2.31.0
+
+# UTILS
+numpy>=1.24.0
